@@ -61,4 +61,4 @@ The following is additional functionality:
 * PCI DSS
 
 ## Contact 📬
-For technical questions or issues please see the [project issue tracker](https://github.com/cisagov/cset/issues) or contact Barry Hansen ([@INLGuy](https://github.com/inlguy)), 208.526.7036, Barry.Hansen@inl.gov
+For technical questions or issues please see the [project issue tracker](https://github.com/cisagov/cset/issues) or contact Barry Hansen ([@INLGuy](https://github.com/inlguy))
