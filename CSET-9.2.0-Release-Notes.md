@@ -1,4 +1,4 @@
-# CSET 9.0.1
+# CSET 9.2.0
 
 Planned release on November 1st, 2019
 
