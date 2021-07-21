@@ -22,6 +22,7 @@ CSET Version 9.0 migrated to the web, making mobile functionality possible.
 * NIST SP 800-171
 * NIST Cybersecurity Framework V1.1
 
-* Issues:
+## Issues:
+
   * When using the stand-alone install, the user will need refresh the screen when importing an assessment. After the upload popup closes, refresh the screen to see the imported assessment.
   * Mobile functionality there are formatting issues on some mobile platforms depending on device resolution.
