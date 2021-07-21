@@ -8,7 +8,7 @@ Planned release on March 2018
 
 * **Tear out sheets** for system administrators
 
-* **Enhanced Performance of Aggregation portion of the the CSET
+* **Enhanced Performance of Aggregation portion of the the CSET**
 
 ## New Standards Included 📑
 
