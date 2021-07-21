@@ -13,7 +13,7 @@ Planned release on July 2014
 
 * Framework for Improving Critical Infrastructure Cybersecurity, Version 1.0, National Institute ofStandards, February 12, 2014
 
-**Issues:**
+## Issues:
 
 * Some anti-virus software programs have been found to significantly slow the download and installationof CSET from the DHS website.
   * An installation disk may be requested from DHS if this is a problem.
