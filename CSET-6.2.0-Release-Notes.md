@@ -17,6 +17,7 @@ Planned release on January 2015
 * Committee on the National Security Systems Instruction (CNSSI) No. 1253 (ICS), Security Categorization and Control Selection for National Security Systems, Baseline update.
 * North American Electric Reliability Council (NERC) Critical Infrastructure Protection (CIP), revision 5.
 
-**Issues:**
+## Issues:
+
 * Having a screen resolution of 1024 x 768 or less on Windows-based systems can cause CSET display problems.
   * Correct the issue by using a higher screen resolution setting.
