@@ -1,0 +1,1 @@
+[CSET 12.2.1 Slick Sheet](https://github.com/cisagov/cset/releases/download/v12.2.1.0/CSET.12.2.1.slick.sheet_Public.pdf)
