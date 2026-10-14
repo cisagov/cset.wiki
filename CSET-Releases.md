@@ -4,6 +4,16 @@ The following table provides the key dates for the release and distribution of t
 
 |CSET Version|Release Date| Estimated Distribution Date|
 |------------|------------|----------------------------|
+|13.0|October 2026|October 2026|
+|12.0.4.4|July 2025|July 2025|
+|12.0.4.3|May 2025|May 2025|
+|12.2.1|November 2024|November 2024|
+|12.1.2|December 2023|December 2023|
+|12.0.3.2|Septmber 2023|September 2023|
+|11.5.1.0|July 2023|July 2023|
+|11.5.0.0|March 2023|March 2023|
+|11.2.0.0|July 2022|July 2022|
+|11.0.1.3|April 2022|April 2022|
 |10.3|June 2021|June 2021|
 |10.2|April 2021|April 2021|
 |10.1|October 2020|October 2020|
